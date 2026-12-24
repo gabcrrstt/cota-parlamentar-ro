@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cota Parlamentar RO — gastos dos deputados federais de Rondônia</title>
+<meta name="description" content="Gastos da cota parlamentar (CEAP) dos deputados federais de Rondônia por mês e categoria, principais fornecedores, comparação com a média nacional e itens fora do padrão para conferir.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cota Parlamentar RO">
+<meta property="og:description" content="Gastos da cota parlamentar dos deputados federais de Rondônia, com dados abertos da Câmara.">
+<meta property="og:image" content="https://gabcrrstt.github.io/cota-parlamentar-ro/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gabcrrstt.github.io/cota-parlamentar-ro/cover.png">
+<meta name="theme-color" content="#070b16">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=JetBrains+Mono:wght@400;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <p class="selo">dados abertos · Câmara dos Deputados</p>
+  <h1>Cota Parlamentar <span>RO</span></h1>
+  <p class="sub">Quanto os deputados federais de Rondônia gastaram da cota (CEAP), em quê, com quem e como isso se compara ao restante do país.</p>
+  <p class="aviso"><b>Leia antes.</b> Os sinais “fora do padrão, vale conferir” são regras estatísticas simples. Eles <b>não indicam irregularidade</b>: apontam documentos que merecem uma olhada no comprovante original. Valores = valor do documento menos glosa.</p>
+  <p id="status" class="status" role="status"></p>
+</header>
+<main>
+  <section class="controles" aria-label="Filtros">
+    <label>Ano <select id="ano"></select></label>
+  </section>
+  <section id="resumo" class="cards" aria-live="polite"></section>
+  <h2>Deputados</h2>
+  <p class="dica">Toque em um deputado para ver meses, categorias, fornecedores e itens para conferir.</p>
+  <section id="lista"></section>
+</main>
+<footer>
+  <p><b>Fontes:</b>
+    <a href="https://www.camara.leg.br/transparencia/gastos-parlamentares">Gastos parlamentares (CEAP) — Câmara dos Deputados</a>,
+    <a href="https://dadosabertos.camara.leg.br">API de Dados Abertos da Câmara</a>.
+    Dados públicos, uso conforme os termos do portal de dados abertos.</p>
+  <p>Média nacional: média, entre todos os deputados com algum gasto no período, do total gasto (inclui suplentes com mandato parcial). Regras e limiares: <a href="https://github.com/gabcrrstt/cota-parlamentar-ro#regras-de-sinais">README</a>.</p>
+  <p>Projeto independente de <a href="https://gabcrrstt.github.io/">Gabrielly Cristine</a> · <a href="https://github.com/gabcrrstt/cota-parlamentar-ro">código no GitHub</a>.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
